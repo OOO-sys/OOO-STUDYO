@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>İsim Kutucuğu</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #1e1e2f;
+            color: #f0f0f5;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            margin: 0;
+        }
+        input {
+            padding: 10px;
+            font-size: 18px;
+            border-radius: 8px;
+            border: none;
+            margin-bottom: 20px;
+            width: 250px;
+            text-align: center;
+        }
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            border-radius: 8px;
+            border: none;
+            background-color: #ff79c6;
+            color: white;
+            cursor: pointer;
+        }
+        p {
+            margin-top: 20px;
+            font-size: 20px;
+        }
+    </style>
+</head>
+<body>
+    <h1>İsmini Yaz!</h1>
+    <input type="text" id="nameInput" placeholder="İsmini buraya yaz">
+    <button onclick="showName()">Göster</button>
+    <p id="output"></p>
+
+    <script>
+        function showName() {
+            const name = document.getElementById("nameInput").value;
+            document.getElementById("output").innerText = "Merhaba, " + name + "!";
+        }
+    </script>
+</body>
+</html>
